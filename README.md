@@ -6,7 +6,6 @@
 </p>
 
 <p align="center">
-  <a href="https://checkpoint-omega-two.vercel.app"><img src="https://img.shields.io/badge/Demo-online-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Demo"/></a>
   <img src="https://img.shields.io/badge/Next.js%2016-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/>
   <img src="https://img.shields.io/badge/React%2019-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
@@ -15,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://checkpoint-omega-two.vercel.app"><b>🔗 Acessar o projeto</b></a> · 🚧 <i>Em desenvolvimento</i>
+  🚧 <i>Em desenvolvimento</i>
 </p>
 
 ---
